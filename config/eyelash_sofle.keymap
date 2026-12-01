@@ -108,7 +108,7 @@
         compatible = "zmk,combos";
 
         Undo {
-            bindings = <&kp LC(Z)>;
+            bindings = <&kp K_APP>;
             key-positions = <2 3>;
         };
 
@@ -256,7 +256,7 @@
 
         Default {
             bindings = <
-&kp MINUS           &kp EQUAL        &kp LS(INSERT)   &kp LC(INSERT)  &kp INSERT           &kp DELETE              &kp UP_ARROW     &kp UP               &kp LEFT             &kp DOWN      &kp RIGHT         &kp BACKSPACE          &kp PRINTSCREEN
+&kp MINUS           &kp EQUAL        &kp LS(INSERT)   &kp LC(INSERT)  &kp LC(Z)            &kp DELETE              &kp UP_ARROW     &kp UP               &kp LEFT             &kp DOWN      &kp RIGHT         &kp BACKSPACE          &kp PRINTSCREEN
 &kp TAB             &kp Q            &Lmt LEFT_ALT W  &Llt 5 E        &kp R                &kp T                   &kp DOWN_ARROW   &kp Y                &kp U                &Rlt 6 I      &Rmt RIGHT_ALT O  &kp P                  &kp BACKSLASH
 &kp LS(LA(LC(F8)))  &Lmt LEFT_GUI A  &Llt 3 S         &Lmt LCTRL D    &Lmt LSHIFT F        &kp G                   &kp LEFT_ARROW   &kp H                &Rmt RSHIFT J        &Rmt RCTRL K  &Rlt 3 L          &Rmt RIGHT_GUI RETURN  &kp MINUS
 &double_return      &kp Z            &kp X            &kp C           &kp V                &kp B                   &kp RIGHT_ARROW  &kp N                &kp M                &kp COMMA     &kp DOT           &kp FSLH               &kp APOS
