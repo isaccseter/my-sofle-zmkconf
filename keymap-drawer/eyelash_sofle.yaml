@@ -5,7 +5,7 @@ layers:
   - {t: '=', s: +}
   - Sft+Ins
   - Ctl+Ins
-  - Ins
+  - Ctl+Z
   - $$mdi:backspace-reverse-outline$$
   - $$mdi:arrow-up-bold$$
   - $$mdi:arrow-up-bold$$
@@ -457,7 +457,7 @@ layers:
   - {t: '$$mdi:transfer$$', type: trans}
 combos:
 - p: [2, 3]
-  k: Ctl+Z
+  k: APP
 - p: [39, 40]
   k: '&soft_off'
 - p: [48, 49]
