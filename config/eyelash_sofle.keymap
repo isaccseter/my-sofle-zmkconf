@@ -79,17 +79,6 @@
         hold-trigger-on-release;
     };
 
-    ptsrn_ctrl: ptsrn_ctrl {
-        compatible = "zmk,behavior-hold-tap";
-        label = "PTSRN_CTRL";
-        bindings = <&kp>, <&kp>;
-
-        #binding-cells = <2>;
-        tapping-term-ms = <250>;
-        flavor = "balanced";
-        hold-while-undecided;
-    };
-
     de_semicolon: de_semicolon {
         compatible = "zmk,behavior-mod-morph";
         label = "DE_SEMICOLON";
@@ -281,7 +270,7 @@
 
         Navigation {
             bindings = <
-&trans  &trans    &trans    &trans      &trans     &trans    &trans  &trans            &trans         &trans        &trans             &trans  &trans
+&trans  &trans    &trans    &trans      &trans     &trans    &trans  &trans            &trans         &kp INS       &trans             &trans  &trans
 &trans  &trans    &kp LALT  &kp DELETE  &trans     &trans    &trans  &kp LC(LEFT)      &kp HOME       &kp END       &kp LC(RIGHT)      &trans  &trans
 &trans  &kp LGUI  &mo 3     &kp LSHFT   &kp LCTRL  &trans    &trans  &kp LEFT          &kp DOWN       &kp UP_ARROW  &kp RIGHT          &trans  &trans
 &trans  &trans    &trans    &trans      &trans     &trans    &trans  &kp LC(LS(LEFT))  &kp PAGE_DOWN  &kp PAGE_UP   &kp LC(LS(RIGHT))  &trans  &trans
